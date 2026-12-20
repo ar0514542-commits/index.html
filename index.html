@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Website</title>
+</head>
+<body>
+
+<center>
+    <h2>SAYLANI WELFARE</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <th><a href="#home">Home</a></th>
+            <th><a href="#about">About</a></th>
+            <th><a href="#gallery">Gallery</a></th>
+            <th><a href="#media">Media</a></th>
+            <th><a href="#contact">Contact</a></th>
+            <th><a href="#login">Login</a></th>
+            <th><a href="#register">Register</a></th>
+        </tr>
+    </table>
+</center>
+<hr>
+
+<div id="home">
+    <h1>Home Page</h1>
+    <h2>I'm learning Web and Mobile App Development.</h2>
+    <p>Welcome to our website!</p>
+
+    <h2>Lists</h2>
+    <h3>Order List</h3>
+    <ol>
+        <li>List item 1</li>
+            <li>List item 2</li>
+            <li>List item 3</li>
+            <li>List item 4</li>
+            <li>List item 5</li>
+    </ol>
+
+    <h3>Unordered List</h3>
+    <ul>
+                    <li>List item 1</li>
+            <li>List item 2</li>
+            <li>List item 3</li>
+            <li>List item 4</li>
+            <li>List item 5</li>
+
+    </ul>
+</div>
+<hr>
+
+<div id="about">
+    <h1>About Page</h1>
+    <h2>About Our Organization</h2>
+    <p>Welcome to our organization. We provide education
+    and help people learn modern technology.</p>
+
+    <h2>Chairman Message</h2>
+    <p>Assalam-o-Alaikum</p>
+    <p>Education is the key to success.</p>
+    <b>Owner Name</b>
+</div>
+<hr>
+
+<div id="gallery">
+    <h1>Gallery Page</h1>
+    <h2>Our Beautiful Gallery</h2>
+
+    <figure>
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+        alt="Beautiful Nature" width="300">
+        <figcaption>Beautiful Nature</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+        alt="Mountain Lake" width="300">
+        <figcaption>Beautiful Mountain Lake</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+        alt="Green Forest" width="300">
+        <figcaption>Green Forest</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+        alt="Beautiful Landscape" width="300">
+        <figcaption>Beautiful Landscape</figcaption>
+    </figure>
+</div>
+<hr>
+
+<div id="media">
+    <h1>Media Page</h1>
+
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <h2>Video</h2>
+    <video width="500" height="300" controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+</div>
+<hr>
+
+<div id="contact">
+    <center>
+        <h1>Contact Page</h1>
+        <h2>How Can We Help?</h2>
+
+        <form action="#">
+            <p>Name: <input type="text" placeholder="Full Name" required></p>
+            <p>Email: <input type="email" placeholder="Email"></p>
+            <p>Subject: <input type="text" placeholder="Subject" required></p>
+            <p><textarea rows="6" cols="40"
+            placeholder="Your Message"></textarea></p>
+            <button type="submit">Send Message</button>
+        </form>
+    </center>
+</div>
+<hr>
+
+<div id="login">
+    <center>
+        <h1>Login Page</h1>
+        <fieldset>
+            <legend>Login</legend>
+            <p>Email:<br><input type="email" required></p>
+            <p>Password:<br><input type="password" required></p>
+            <button type="submit">Login</button>
+            <p><a href="#register">Not a user?</a></p>
+        </fieldset>
+    </center>
+</div>
+<hr>
+
+<div id="register">
+    <center>
+        <h1>Register Page</h1>
+        <fieldset>
+            <legend>Register</legend>
+
+            <p>Full Name:<br><input type="text" required></p>
+            <p>Email:<br><input type="email" required></p>
+            <p>Password:<br><input type="password" required></p>
+
+            <p>Gender:<br>
+                <input type="radio" name="gender" required> Male
+                <input type="radio" name="gender"> Female
+            </p>
+
+            <p>Hobbies:<br>
+                <input type="checkbox"> Music
+                <input type="checkbox"> Art
+                <input type="checkbox"> Painting
+            </p>
+
+            <p>Country:<br>
+                <select>
+                    <option>Pakistan</option>
+                    <option>India</option>
+                    <option>USA</option>
+                </select>
+            </p>
+
+            <p>DOB:<br><input type="date"></p>
+            <p>Upload Photo:<br><input type="file"></p>
+
+            <button type="submit">Register</button>
+            <p><a href="#login">Already a user?</a></p>
+        </fieldset>
+    </center>
+</div>
+
+<hr>
+<center>
+    <footer>
+        <p>Copyright © 2026. All rights reserved.</p>
+    </footer>
+</center>
+
+</body>
+</html>
